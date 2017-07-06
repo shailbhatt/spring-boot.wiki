@@ -69,3 +69,20 @@ Now let’s see the following changes we are made in the logback.xml as below
 `</configuration>`
 
 ***
+
+## Custom log configuration
+The various logging systems can be activated by including the appropriate libraries on the classpath, and further customized by providing a suitable configuration file in the root of the classpath, or in a location specified by the Spring Environment property logging.config.
+
+Depending on your logging system, the following files will be loaded:
+1. Logback -> logback-spring.xml, logback-spring.groovy, logback.xml or logback.groovy
+2. Log4j2 -> log4j2-spring.xml or log4j2.xml
+3. JDK (Java Util Logging) -> logging.properties
+
+
+There are following properties we can use for custom log configuration
+* logging.file -> Used in default log configuration if defined for logging file name.
+* logging.path -> Used in default log configuration if defined for logging file path of directory.
+* logging.pattern.console -> The log pattern to use on the console.
+* logging.pattern.file -> The log pattern to use in a file.
+* logging.pattern.level -> The format to use to render the log level.
+* logging.exception-conversion-word -> The conversion word that’s used when logging exceptions.
