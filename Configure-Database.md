@@ -10,10 +10,10 @@ _We can configure the database properties in application.properties file so that
 
 ***
 
-` spring.datasource.driver-class-name=com.mysql.jdbc.Driver`
- `spring.datasource.url=jdbc:mysql://localhost:3306/dojdb`
- `spring.datasource.username=root`
- `spring.datasource.password=root`
+spring.datasource.url=jdbc:mysql://localhost:3306/dojdb
+spring.datasource.username=root
+spring.datasource.password=root
+spring.datasource.driver-class-name=com.mysql.jdbc.Driver``
 
 ***
 You could also customize many additional settings for connection pooling either tomcat connection pooling (spring.datasource.tomcat.*) as following:
@@ -24,4 +24,11 @@ You could also customize many additional settings for connection pooling either 
 `spring.datasource.tomcat.max-active=50`
 `# Validate the connection before borrowing it from the pool.`
 `spring.datasource.tomcat.test-on-borrow=true`
+
+***
+### Maven Configurations for MySQL Dependencies
+`<dependency>`
+ `<groupId>mysql</groupId>`
+ `<artifactId>mysql-connector-java</artifactId>`
+`</dependency>`
 
