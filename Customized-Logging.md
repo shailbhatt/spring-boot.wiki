@@ -19,4 +19,8 @@ Logback.xml
 `</configuration>`
 
 ***
+There are following things we have note:
 
+* We are using a appender STDOUT using ConsoleAppender which prints to the console
+* We are giving pattern to the appender to build the log message
+* Set up a root logger which logs any message above INFO level using the STDOUT appender
