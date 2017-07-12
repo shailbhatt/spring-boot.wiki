@@ -42,5 +42,9 @@ When we run our Spring Boot Web Application using CLI, Spring Boot Actuator auto
 We actually use HTTP Request methods like GET and POST to represent Management EndPoints using Spring Boot Actuator.
 
 
+ ### To check mappings to your application context , you can test it through postman as below
+http://localhost:port/server.contextPath/mappings
+
+
 
 
