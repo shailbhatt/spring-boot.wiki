@@ -43,7 +43,31 @@ We actually use HTTP Request methods like GET and POST to represent Management E
 
 
  ### To check mappings to your application context , you can test it through postman as below
-http://localhost:port/server.contextPath/mappings
+1. http://localhost:port/server.contextPath/mappings
+
+2. http://localhost:port/server.contextPath/health
+
+{
+    "status": "UP",
+    "diskSpace": {
+        "status": "UP",
+        "total": 395172638720,
+        "free": 339066585088,
+        "threshold": 10485760
+    },
+    "db": {
+        "status": "UP",
+        "database": "MySQL",
+        "hello": 1
+    }
+}
+
+## CORS support
+Cross-origin resource sharing (CORS) is a W3C specification that allows you to specify in a flexible way what kind of cross domain requests are authorized. Actuator’s MVC endpoints can be configured to support such scenarios.
+
+* endpoints.cors.allowed-origins=http://example.com
+* endpoints.cors.allowed-methods=GET,POST
+
 
 
 
